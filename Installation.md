@@ -1,5 +1,3 @@
-# Installation
-
 ### Create React App
 If you are starting from zero the first step is to initialise a project with [CRA](https://github.com/facebookincubator/create-react-app):
 
