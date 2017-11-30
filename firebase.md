@@ -30,5 +30,23 @@ const config = {
 From the name of the properties we can see that one of them is for the `production` and the other for `development`. If you don't split your project into prod and dev you can just replace both configs with the configs for your Firebase project. The reason we are splitting those is that every project that goes to production should not be touched by the development. And with Firebase it is very easy to just create a new project that will be your development project. When starting a new project or playing with RMW separated projects are nor a mus but as soon your deploy your project to production you should add a separate development project.
 
 ## Add your project
+We still have to say to the `firebase-tools` what project to use for deployment. Take sure that you have installed the `firebase-toosl` globale with the command:
+
+```js
+npm i firebase-tools -g
+```
+
+We do this with a simple command:
+
+```js
+firebase use --add
+```
+
+When the command is successful you will be prompted to select one of your Firebase projects. You can do so by scrolling with the up and down keys on your keyboard and hitting enter on the project you want. After that you will be prompted to define an alias for your project. If no provided the alias will be default. 
+
+**IMPORTANT:** it is very important to add your project 3 times for the `default`, `dev` and `prod` aliases. If you have separated dev and prod projects you should add the dev project as `dev` alias and the prod as `prod` alias. For the default I use always the dev project. To add the project for multiple aliases just run the above command for each alias.
+
+## Prepare functions
+//TO DO
 
 
