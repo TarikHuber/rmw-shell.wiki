@@ -1,5 +1,3 @@
-# Setup Firebas
-
 After the installation of `rmw-shell` we need to change the firebase configs so the library know on what Firebase project it has to refer. If you don't provide any configs for Firebase or don't change the default one `rmw-shell` will fallback to the Firebase [React Most Wanted](https://github.com/TarikHuber/react-most-wanted) project.
 
 ## Configs
